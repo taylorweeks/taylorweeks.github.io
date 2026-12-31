@@ -1,0 +1,32 @@
+
+@font-face{font-family:Archivo;src:url(/files/archivo.woff2) format("woff2");font-weight:100 900;font-stretch:62% 125%;font-display:swap}
+:root{--harbor:#16303f;--steel:#4b606d;--river:#1f638f;--sky:#d9e8f1;--mist:#eff5f8;--line:#c5d5de;--glint:#e3a93c}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:#fff;color:var(--harbor);font:400 17px/1.6 Archivo,Arial,sans-serif}
+h1,h2,h3,p,ul,figure,dl,dd{margin:0;padding:0}
+h1,h2,h3{font-stretch:112%;font-weight:640;letter-spacing:-.015em;line-height:1.12;text-wrap:balance}
+h1{font-size:clamp(2.5rem,6vw,4.5rem)}
+h2{font-size:clamp(1.7rem,3.2vw,2.4rem)}
+h3{font-size:1.3rem}
+p{max-width:66ch;text-wrap:pretty}
+a{color:var(--river);text-underline-offset:.18em;text-decoration-thickness:1px}
+a:hover{text-decoration-thickness:2px}
+a:focus-visible,summary:focus-visible{outline:3px solid var(--glint);outline-offset:3px}
+img{display:block;max-width:100%;height:auto}
+.w{width:min(1160px,100% - 2.5rem);margin-inline:auto}
+.btn{display:inline-block;padding:.72rem 1.25rem;background:var(--harbor);color:#fff;text-decoration:none;font-weight:560;border:1.5px solid var(--harbor)}
+.btn:hover{background:var(--river);border-color:var(--river)}
+.btn.q{background:transparent;color:var(--harbor)}.btn.q:hover{background:var(--harbor);color:#fff}
+.acts{display:flex;flex-wrap:wrap;gap:.75rem}
+.links{display:flex;flex-wrap:wrap;gap:.35rem 1.5rem;font-weight:560}
+.tech{color:var(--steel);font-size:.95rem}
+.note{color:var(--steel);font-size:.875rem}
+nav.top-nav{border-bottom:1px solid var(--line)}nav.top-nav .w{display:flex;flex-wrap:wrap;gap:.35rem 2rem;align-items:center;justify-content:space-between;padding:1rem 0}
+nav.top-nav a{color:var(--harbor);text-decoration:none;font-size:1rem}nav.top-nav a:hover{text-decoration:underline}nav.top-nav .me{font-weight:660;font-stretch:112%;font-size:1.1rem}
+nav.top-nav ul{list-style:none;display:flex;flex-wrap:wrap;gap:.25rem 1.6rem}nav.top-nav [aria-current]{font-weight:660}
+.skip{position:absolute;left:-999px}.skip:focus{left:1rem;top:1rem;background:#fff;padding:.5rem 1rem;z-index:9}
+footer{background:var(--harbor);color:var(--sky);padding:3.25rem 0}
+footer .w{display:flex;flex-wrap:wrap;gap:1.5rem 4rem;align-items:baseline;justify-content:space-between}
+footer h2{color:#fff}footer a{color:#fff}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
