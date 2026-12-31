@@ -4,49 +4,37 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Taylor Weeks</title>
-<meta name="description" content="Taylor Weeks is a finance student at the University of Notre Dame, Class of 2027, focused on trading, market research and the software that supports it.">
+<meta name="description" content="Taylor Weeks is a finance student at the University of Notre Dame, Class of 2027, seeking a full-time role in trading or equity research.">
 <link rel="canonical" href="https://taylorweeks.github.io/">
-<meta property="og:title" content="Taylor Weeks"><meta property="og:description" content="Taylor Weeks is a finance student at the University of Notre Dame, Class of 2027, focused on trading, market research and the software that supports it."><meta property="og:url" content="https://taylorweeks.github.io/"><meta property="og:type" content="website"><meta property="og:image" content="https://taylorweeks.github.io/img/share.jpg">
+<meta property="og:title" content="Taylor Weeks"><meta property="og:description" content="Taylor Weeks is a finance student at the University of Notre Dame, Class of 2027, seeking a full-time role in trading or equity research."><meta property="og:url" content="https://taylorweeks.github.io/"><meta property="og:type" content="website"><meta property="og:image" content="https://taylorweeks.github.io/img/share.jpg">
 <link rel="icon" href="/img/icon.svg">
 <link rel="preload" href="/files/archivo.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/style.css">
 <style>
-.hero{position:relative;background:#a9cbe0;overflow:hidden}
-.hero img{width:100%;height:min(40vw,48rem);object-fit:cover;object-position:50% 0}
-.hero .w{position:absolute;inset:0;padding-top:clamp(1.5rem,2.6vw,3.25rem)}
-.hero h1{font-size:clamp(3rem,9.2vw,7.5rem);font-stretch:122%;font-weight:700;letter-spacing:-.035em;line-height:.95}
-.hero p{font-size:clamp(1.05rem,1.7vw,1.35rem);line-height:1.45;max-width:34ch;margin-top:1.1rem;font-weight:480}
-.bar{background:var(--harbor);color:var(--sky);padding:1.1rem 0}
-.bar .w{display:flex;flex-wrap:wrap;gap:.9rem 2rem;align-items:center;justify-content:space-between}
-.bar .btn{background:#fff;color:var(--harbor);border-color:#fff}.bar .btn.q{background:transparent;color:#fff;border-color:#7d97a5}
-.bar .btn:hover{background:var(--sky);color:var(--harbor)}
-.about{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:1.5rem 4rem;padding:clamp(3.5rem,8vw,6.5rem) 0}
-.about p{font-size:1.15rem}.about p+p{margin-top:1rem}
-.work{background:var(--mist);padding:clamp(3.5rem,7vw,5.5rem) 0}
-.work .top{display:flex;flex-wrap:wrap;gap:.5rem 2rem;align-items:baseline;justify-content:space-between;margin-bottom:2rem}
-.lead{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:2rem 3rem;align-items:center}
-.lead img{border:1px solid var(--line)}
-.lead h3{font-size:1.6rem;margin-bottom:.6rem}
-.duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2rem 3rem;margin-top:3rem;padding-top:2.5rem;border-top:1px solid var(--line)}
-.duo h3{margin:0 0 .35rem}.proof{margin-top:.9rem;font-weight:620;font-size:1.1rem;line-height:1.4;color:var(--river)}.play{grid-template-columns:minmax(0,5fr) minmax(0,7fr);margin-top:3rem;padding-top:2.5rem;border-top:1px solid var(--line)}
-.int{padding:clamp(3.5rem,7vw,5.5rem) 0}
-.int dl{margin-top:1.75rem;border-top:1.5px solid var(--harbor)}
-.int dl div{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:.2rem 3rem;padding:1.1rem 0;border-bottom:1px solid var(--line)}
-.int dt{font-weight:620;font-stretch:108%;font-size:1.12rem}
-.air{position:relative}.air img{width:100%;height:clamp(20rem,46vw,34rem);object-fit:cover}
-.air div{position:absolute;left:max(1.25rem,calc((100% - 1160px)/2));bottom:0;background:#fff;padding:1.75rem 2rem 1.5rem;max-width:26rem}
-.air p{margin:.5rem 0 .9rem}
-@media(max-width:820px){.about,.lead,.lead.play,.duo,.int dl div{grid-template-columns:minmax(0,1fr)}.hero img{height:34rem;object-position:80% 100%}.air div{position:static;max-width:none;padding:1.75rem 1.25rem}.duo{gap:1.5rem}}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);min-height:min(34rem,72vh)}
+.hero .t{padding:clamp(2.5rem,5vw,4.5rem) clamp(1.5rem,4vw,4rem) clamp(2.5rem,5vw,4.5rem) max(1.25rem,calc((100vw - 1120px)/2));align-self:center}
+.hero h1{font-size:clamp(2.6rem,4.6vw,3.9rem);line-height:1.05}
+.hero p{margin-top:1.1rem;font-size:1.2rem;line-height:1.5}.hero p.seek{font-size:1.0625rem;line-height:1.6}
+.hero .acts{margin-top:1.75rem}.hero>img{width:100%;height:100%;object-fit:cover;object-position:62% 60%}
+.facts{list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.75rem 3rem}
+.facts strong{display:block;color:var(--ink);font-size:1.3rem;font-weight:620;line-height:1.3;margin-bottom:.3rem}
+.lead{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:1.75rem 3rem;align-items:center}
+.lead h3{font-size:1.45rem}.lead p{margin-top:.6rem}.lead .links{margin-top:1rem}
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2.75rem 3rem;margin-top:3rem}
+.cards img{width:100%;aspect-ratio:16/9;object-fit:cover;object-position:top;border:1px solid var(--line)}
+.cards h3{margin-top:1rem}.cards p{margin-top:.25rem}.cards .links{margin-top:.5rem}
+.all{margin-top:2.5rem}
+.air{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:1.5rem 3rem;align-items:center}.air img{width:100%;aspect-ratio:21/9;object-fit:cover}.air .links{margin-top:.8rem}
+@media(max-width:820px){.hero,.lead,.facts,.air{grid-template-columns:minmax(0,1fr)}.hero>img{height:15rem}.hero .t{padding:2.5rem 1.25rem}.facts{gap:1.4rem}}
+@media(max-width:620px){.cards{grid-template-columns:minmax(0,1fr)}}
 </style>
 </head>
 <body>
 <a class="skip" href="#content">Skip to content</a><nav class="top-nav" aria-label="Main"><div class="w"><a class="me" href="/">Taylor Weeks</a><ul><li><a href="/" aria-current=page>Home</a></li><li><a href="/projects/">Projects</a></li><li><a href="/performance/">Performance</a></li><li><a href="/resume/">Resume</a></li><li><a href="/personal-interests/">Personal interests</a></li></ul></div></nav>
-
-<header class="hero"><img src="/img/skyline.webp" alt="Lower Manhattan seen across the Hudson River, photographed by drone from Jersey City"><div class="w"><h1>Taylor Weeks</h1><p>Finance student at the University of Notre Dame, focused on market research and the software that supports it.</p></div></header>
-<div class="bar"><div class="w"><span>BBA in Finance, University of Notre Dame, Class of 2027</span><div class="acts"><a class="btn" href="/resume/">View resume</a></div></div></div>
-<main id="content">
-<section class="about w"><h2>Market research, supported by software</h2><div><p>My research began in 2020 with an Excel model that compared moving-average strategies with a buy-and-hold approach. In 2024 I began trading price differences between prediction markets, earning a 19% return over six months on a portfolio averaging approximately $8,000.</p><p>I currently develop a platform that records Polymarket order books and evaluates strategies on unseen data, and I manage a paper portfolio of small-cap equities selected with valuation models. </p><p><strong>I am seeking a full-time position beginning in summer 2027</strong> in sales and trading, quantitative trading or equity research. I am open to relocation anywhere in the United States and to select countries abroad.</p></div></section>
-<section class="work"><div class="w"><div class="top"><h2>Selected work</h2><a href="/projects/">View all nine projects</a></div>
+<header class="hero"><div class="t"><h1>Taylor Weeks</h1><p>Finance student at the University of Notre Dame. I research markets and build software to test trading strategies.</p><p class="seek"><strong>Seeking a full-time role from summer 2027</strong> in sales and trading, quantitative trading or equity research. Open to relocation within the U.S. and to select countries abroad.</p><div class="acts"><a class="btn" href="/resume/">View resume</a><a class="btn q" href="/projects/">View projects</a></div></div><img src="/img/skyline.webp" alt="Lower Manhattan across the Hudson River, photographed by drone" ></header>
+<main id="content" class="w">
+<section class="sec"><h2>Highlights</h2><ul class="facts"><li><strong>19% return in six months</strong>Prediction-market arbitrage on a portfolio averaging about $8,000.</li><li><strong>120,000+ lines of code</strong>A Polymarket research platform with more than 2,600 automated tests.</li><li><strong>Small-cap paper portfolio</strong>Ten stocks selected with valuation models. <a href="/performance/">View performance</a></li></ul></section>
+<section class="sec"><h2>Selected work</h2>
 <article class="lead"><figure><svg viewBox="0 0 640 400" role="img" aria-labelledby="dt" style="width:100%;height:auto;display:block"><title id="dt">How a strategy is tested: recordings are split 60, 20 and 20 percent into build, validation and holdout sets before paper trading</title>
 <rect width="640" height="400" fill="#16303f"/><g font-family="Archivo,Arial,sans-serif" fill="#fff">
 <text x="36" y="48" font-size="19" font-weight="620">Order books recorded continuously</text>
@@ -55,19 +43,16 @@
 <rect x="36" y="232" width="340.8" height="58" fill="#7fb2d1"/><rect x="376.8" y="232" width="113.6" height="58" fill="#d9e8f1"/><rect x="490.4" y="232" width="113.6" height="58" fill="#e3a93c"/>
 <g fill="#16303f" font-size="17" font-weight="620"><text x="50" y="267">Build, oldest 60%</text><text x="388" y="258">Validation</text><text x="388" y="278">20%</text><text x="502" y="258">Holdout</text><text x="502" y="278">20%</text></g>
 <text x="36" y="334" font-size="19" font-weight="620">Paper trading on live prices</text>
-<path d="M36 364 L80 358 L124 367 L168 361 L212 370 L256 360 L300 366 L344 357 L388 368 L432 362 L476 369 L520 359 L564 366 L604 362" fill="none" stroke="#d9e8f1" stroke-width="2.5"/></g></svg></figure><div><h3>Prediction-market trading platform</h3><p>Records Polymarket order books continuously, evaluates hundreds of thousands of trading ideas per minute, and retains only those that hold up on new data. It also screens related markets for arbitrage and simulates market making, supported by a trading engine written in Rust.</p><p class="proof">More than 120,000 lines of code and 2,600 automated tests</p><p style="margin-top:.8rem"><a href="/projects/">Read more</a></p></div></article>
-<div class="duo"><article><h3>Small-cap portfolio app</h3><p>Manages a paper portfolio to fund standards, with net asset value per share, a benchmark, risk statistics and a daily review of new SEC filings.</p></article><article><h3>T-Studio</h3><p>Combines video, photo, recording and conversion tools in one application with a shared library, removing the need to move files between programs.</p></article><article><h3>Doubles</h3><p>Identifies duplicate photos even after cropping, filtering, mirroring or a screenshot, where simpler tools detect only identical files.</p></article><article><h3>Wavez</h3><p>A music recognition game that draws evenly from an entire playlist, with cooperative and competitive modes.</p></article></div>
-<article class="lead play"><div><h3>Pit Happens</h3><p>A Formula-style racing game that runs in the browser. Tires heat, wear and lose grip, slipstreaming reduces drag, and up to 25 opponents race on 84 circuits modeled on real ones.</p><p style="margin-top:1.2rem"><a class="btn" href="https://taylorweeks.github.io/pit-happens/">Play Pit Happens</a></p></div><figure><img src="/img/pit.webp" alt="Pit Happens race with timing tower, track map and weather radar"></figure></article></div></section>
-<section class="int w"><h2>Areas of interest</h2><dl>
-<div><dt>Systematic trading</dt><dd>Identifying small, repeatable pricing errors and confirming that they are not the result of chance.</dd></div>
-<div><dt>Prediction markets</dt><dd>Studying how prices form in emerging markets such as Polymarket and Kalshi.</dd></div>
-<div><dt>Equity research</dt><dd>Valuing smaller companies with discounted cash flow models, with an emphasis on margin of safety.</dd></div>
-<div><dt>Software and game design</dt><dd>Identifying the limitations of existing tools and designing improved alternatives.</dd></div>
-<div><dt>Nutrition on a budget</dt><dd>Examining the lowest cost of a highly nutritious diet, motivated by volunteer work and an interest in poverty studies.</dd></div>
-<div><dt>Aerial photography</dt><dd>Photographing landscapes and skylines from New Jersey and Pennsylvania, including Lower Manhattan.</dd></div></dl></section>
-<section class="air"><img src="/img/reservation.webp" alt="Lake and forest at South Mountain Reservation in New Jersey, seen from the air"><div><h2>Drone photography</h2><p>Aerial photographs of landscapes, skylines and shipyards.</p><a href="/personal-interests/">View the photographs</a></div></section>
+<path d="M36 364 L80 358 L124 367 L168 361 L212 370 L256 360 L300 366 L344 357 L388 368 L432 362 L476 369 L520 359 L564 366 L604 362" fill="none" stroke="#d9e8f1" stroke-width="2.5"/></g></svg></figure><div><h3>Prediction-market trading platform</h3><p>Records Polymarket order books, tests strategies on unseen data and paper-trades those that pass.</p><p class="meta">Python, Rust, SQLite and AWS</p><div class="links"><a href="/projects/#markets">View details</a></div></div></article>
+<div class="cards">
+<article><img src="/img/portfolio.webp" alt="Portfolio app with returns, drawdown and sector exposure" ><h3>Small-cap portfolio app</h3><p>Tracks NAV per share, risk and new SEC filings. <span class="note">Sample data shown.</span></p></article>
+<article><img src="/img/tstudio.webp" alt="T-Studio video editor with two clips on the timeline" ><h3>T-Studio</h3><p>Edits video, photos and audio in one application.</p></article>
+<article><img src="/img/doubles.webp" alt="Doubles showing groups of duplicate photos" ><h3>Doubles</h3><p>Finds duplicate photos, even after cropping, filtering or mirroring.</p></article>
+<article><img src="/img/pit.webp" alt="Pit Happens race with timing tower and track map" ><h3>Pit Happens</h3><p>A browser racing game with realistic tire and downforce physics. <a href="https://taylorweeks.github.io/pit-happens/">Play now</a></p></article>
+</div><p class="all"><a class="btn q" href="/projects/">View all nine projects</a></p></section>
+<section class="sec"><h2>Personal interests</h2><div class="air"><div><p>Drone photography, and research into the lowest cost of a nutritious diet.</p><div class="links"><a href="/personal-interests/">View personal interests</a></div></div><img src="/img/reservation.webp" alt="Lake and forest at South Mountain Reservation, New Jersey" ></div></section>
 </main>
-<footer><div class="w"><h2>Contact</h2><div class="links"><a href="tel:+15512275565">(551) 227-5565</a><a href="https://github.com/taylorweeks" target="_blank" rel="noopener">github.com/taylorweeks</a></div></div></footer>
+<footer><div class="w"><strong>Taylor Weeks</strong><div class="links"><a href="tel:+15512275565">(551) 227-5565</a><a href="https://github.com/taylorweeks" target="_blank" rel="noopener">GitHub</a><a href="/files/Taylor_Weeks_Resume.pdf">Resume (PDF)</a></div></div></footer>
 
 </body>
 </html>
